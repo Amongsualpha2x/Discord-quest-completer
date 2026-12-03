@@ -13,14 +13,17 @@ def create_window():
         source = os.path.join(os.path.dirname(__file__), "create.exe")
 
 # Extract temporarily
+
     temp_dir = tempfile.mkdtemp()
-    helper_path = os.path.join(temp_dir, game.get())
+    helper_path = os.path.join(temp_dir, directory.get(), game.get())
+    os.makedirs(os.path.dirname(helper_path), exist_ok=True)
     shutil.copy2(source, helper_path)
 
     subprocess.Popen([helper_path])
 
 root = tk.Tk()
 game = tk.StringVar(value="")
+directory = tk.StringVar(value="")
 frame = ttk.Frame(root, padding=10, width=800, height=600)
 frame.grid()
 ttk.Label(frame, text="Discord quest completer", font=("comic sans ms", 28)).grid(column=0, row=0)
@@ -29,4 +32,6 @@ ttk.Button(frame, text="eve online", command=lambda:(game.set("exefile.exe"), cr
 ttk.Button(frame, text="Arknights: Endfield", command=lambda:(game.set("endfield.exe"), create_window(), print(game.get())), width=100).grid(column=0, row=3)
 ttk.Button(frame, text="Roblox", command=lambda:(game.set("RobloxPlayerBeta.exe"), create_window(), print(game.get())), width=100).grid(column=0, row=4)
 ttk.Button(frame, text="Arkheron", command=lambda:(game.set("arkheron.exe"), create_window(), print(game.get())), width=100).grid(column=0, row=5)
+ttk.Button(frame, text="Zenless zone zero", command=lambda:(game.set("zenlesszonezero.exe"), directory.set("ZenlessZoneZero Game"), create_window(), print(game.get())), width=100).grid(column=0, row=6)
+
 root.mainloop()
