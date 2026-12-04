@@ -12,7 +12,7 @@ def create_window():
     else:
         source = os.path.join(os.path.dirname(__file__), "create.exe")
 
-# Extract temporarily
+
 
     temp_dir = tempfile.mkdtemp()
     helper_path = os.path.join(temp_dir, directory.get(), game.get())
