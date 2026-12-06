@@ -12,7 +12,7 @@ def create_window():
     else:
         source = os.path.join(os.path.dirname(__file__), "create.exe")
 
-
+# Extract temporarily
 
     temp_dir = tempfile.mkdtemp()
     helper_path = os.path.join(temp_dir, directory.get(), game.get())
@@ -33,5 +33,6 @@ ttk.Button(frame, text="Arknights: Endfield", command=lambda:(game.set("endfield
 ttk.Button(frame, text="Roblox", command=lambda:(game.set("RobloxPlayerBeta.exe"), create_window(), print(game.get())), width=100).grid(column=0, row=4)
 ttk.Button(frame, text="Arkheron", command=lambda:(game.set("arkheron.exe"), create_window(), print(game.get())), width=100).grid(column=0, row=5)
 ttk.Button(frame, text="Zenless zone zero", command=lambda:(game.set("zenlesszonezero.exe"), directory.set("ZenlessZoneZero Game"), create_window(), print(game.get())), width=100).grid(column=0, row=6)
-ttk.Button(frame, text="Petit Planet", command=lambda:(game.set("PetitPlanet.exe"), directory.set(""), create_window(), print(game.get())), width=100).grid(column=0, row=6)
+ttk.Button(frame, text="Petit Planet", command=lambda:(game.set("PetitPlanet.exe"), directory.set(""), create_window(), print(game.get())), width=100).grid(column=0, row=7)
+ttk.Button(frame, text="Fortnite", command=lambda:(game.set("FortniteClient-Win64-Shipping.exe"), directory.set(""), create_window(), print(game.get())), width=100).grid(column=0, row=8)
 root.mainloop()
