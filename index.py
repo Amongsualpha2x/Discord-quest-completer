@@ -35,4 +35,5 @@ ttk.Button(frame, text="Arkheron", command=lambda:(game.set("arkheron.exe"), cre
 ttk.Button(frame, text="Zenless zone zero", command=lambda:(game.set("zenlesszonezero.exe"), directory.set("ZenlessZoneZero Game"), create_window(), print(game.get())), width=100).grid(column=0, row=6)
 ttk.Button(frame, text="Petit Planet", command=lambda:(game.set("PetitPlanet.exe"), directory.set(""), create_window(), print(game.get())), width=100).grid(column=0, row=7)
 ttk.Button(frame, text="Fortnite", command=lambda:(game.set("FortniteClient-Win64-Shipping.exe"), directory.set(""), create_window(), print(game.get())), width=100).grid(column=0, row=8)
+ttk.Button(frame, text="Marvel Rivals", command=lambda:(game.set("Marvel-Win64-Shipping.exe "), directory.set("Win64"), create_window(), print(game.get())), width=100).grid(column=0, row=9)
 root.mainloop()
