@@ -1,7 +1,6 @@
-from tkinter import *
-from tkinter import ttk
+import customtkinter
 
-create_root = Tk()
-create_frame = ttk.Frame(create_root, padding=10, width=800, height=600)
+create_root = customtkinter.CTk()
+create_frame = customtkinter.CTkFrame(create_root, width=480, height=360)
 create_frame.grid()
 create_root.mainloop()
