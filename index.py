@@ -38,4 +38,5 @@ tk.CTkButton(frame, text="Fortnite", command=lambda:(game.set("FortniteClient-Wi
 tk.CTkButton(frame, text="Marvel Rivals", command=lambda:(game.set("Marvel-Win64-Shipping.exe "), directory.set("Win64"), create_window(), print(game.get())), width=600).grid(column=0, row=9)
 tk.CTkButton(frame, text="Aniimo", command=lambda:(game.set("Aniimo.exe"), directory.set(""), create_window(), print(game.get())), width=600).grid(column=0, row=10)
 tk.CTkButton(frame, text="Silver palace", command=lambda:(game.set("Silver Palace.exe"), directory.set(""), create_window(), print(game.get())), width=600).grid(column=0, row=11)
+tk.CTkButton(frame, text="Wuthering waves", command=lambda:(game.set("Wuthering Waves.exe"), directory.set("Wuthering Waves"), create_window(), print(game.get())), width=600).grid(column=0, row=12)
 root.mainloop()
